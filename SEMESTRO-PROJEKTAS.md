@@ -1,7 +1,7 @@
 ### Projekto aprašymas
 
 ### Paleidimas
-Norint pasileisti projektą, reikia įsidiegti [Node.js](https://nodejs.org/en/). 
+Norint pasileisti projektą, iš pradžių reikia įsidiegti [Node.js](https://nodejs.org/en/). 
 
 Pirmą kartą paleidžiant projektą per `npm` reikia įsirašyti projekto naudojamus paketus:
 ```
