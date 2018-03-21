@@ -1,4 +1,7 @@
 ### Projekto aprašymas
+Tai naršyklinis 2D programavimo žaidimas, kuriame pagrindinis tikslas yra suprogramuoti savo robotą-tanką taip, kad pastarasis būtų pranašesnis prieš kitų žaidėjų robotus. 
+
+Pats žaidimas nėra skirtas žaidėją mokyti programavimo pagrindų, tačiau gali padėti tobulinti programavimo įgūdžius.
 
 ### Paleidimas
 Norint pasileisti projektą, iš pradžių reikia įsidiegti [Node.js](https://nodejs.org/en/). 
