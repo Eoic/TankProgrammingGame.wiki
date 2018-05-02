@@ -9,5 +9,5 @@
 ### `logErr(message)`
 | Name          | Type          | Default       | Description   |
 | ------------- | ------------- | ------------- | ------------- |
-| `message`     | string        | false         |  Prints red error message to the console  |
+| `message`     | string        | false         |  Prints red message to the console. Could be used to dissociate errors and normal logs  |
 
