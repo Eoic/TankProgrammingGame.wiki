@@ -11,4 +11,4 @@
 | ------------- | ------------- | ------------- | ------------- |
 | `message`     | string        | false         |  Prints red message to the console. Could be used to dissociate errors and normal logs  |
 
-# `Bot` _`static`_ ![alt text](https://github.com/Eoic/bad_logic_projektas/blob/master/static-badge.svg "Logo Title Text 1")
+# `Bot` ![alt text](https://github.com/Eoic/bad_logic_projektas/blob/master/static-badge.svg "Static")
