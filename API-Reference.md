@@ -11,22 +11,13 @@
 | ------------- | ------------- | ------------- | ------------- |
 | `LOG_LEVEL`     | enum        | false         |  Sets log level  |
 
-# `Bot` _`static`_
+# `Robot` _`static`_
 ## Members
 
 ## Methods
 
-### `moveAhead(distance)` <br>
+### `moveForward()` <br>
 Moves your robot forward by given distance.
 
-| Name          | Type          | Default       | Description   |
-| ------------- | ------------- | ------------- | ------------- |
-| `distance`    | number         | false         |  Distance in pixels  |
-
-
-### `moveBack(distance)`
+### `moveBack()`
 Moves your robot backwards by given distance.
-
-| Name          | Type          | Default       | Description   |
-| ------------- | ------------- | ------------- | ------------- |
-| `distance`    | number         | false         |  Distance in pixels  |
