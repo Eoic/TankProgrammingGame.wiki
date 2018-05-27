@@ -6,10 +6,10 @@
 | ------------- | ------------- | ------------- | ------------- |
 | `message`     | string        | false         |  Prints message to the game console  |
 
-### `logErr(message)`
+### `setLevel(LOG_LEVEL)`
 | Name          | Type          | Default       | Description   |
 | ------------- | ------------- | ------------- | ------------- |
-| `message`     | string        | false         |  Prints red message to the console. Could be used to dissociate errors and normal logs  |
+| `LOG_LEVEL`     | enum        | false         |  Sets log level  |
 
 # `Bot` _`static`_
 ## Members
